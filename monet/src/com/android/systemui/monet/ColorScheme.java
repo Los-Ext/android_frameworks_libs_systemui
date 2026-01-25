@@ -135,8 +135,7 @@ public class ColorScheme {
         mNeutral2 = new TonalPalette(bgScheme.neutralVariantPalette,
                 tintBackground && wholePalette ? luminanceFactor : 1f,
                 tintBackground && wholePalette ? chromaFactor : 1f);
-        mError = new TonalPalette(mMaterialScheme.errorPalette,
-                luminanceFactor, chromaFactor);
+        mError = new TonalPalette(mMaterialScheme.errorPalette);
     }
 
     public ColorScheme(@ColorInt int seed, boolean darkTheme) {
